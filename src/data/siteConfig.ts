@@ -23,6 +23,12 @@ export interface ContactConfig {
    */
   whatsappNumber: string;
   businessHours: string;
+  /** Exact Google Maps share link for Get Directions. */
+  googleMapsUrl: string;
+  /** Standard public Google Maps embed URL resolved from the official location. */
+  googleMapsEmbedUrl: string;
+  /** Complete formatted single-string office address. */
+  fullAddress: string;
 }
 
 export interface SiteConfig {
@@ -155,11 +161,15 @@ export const siteConfig: SiteConfig = {
       phoneDisplay: '+91 76768 96491',
       phoneHref: '+917676896491',
       email: 'zspropertyconsultants76@gmail.com',
-      addressLine1: 'Office address to be updated',
-      addressLine2: 'Bengaluru, Karnataka',
+      addressLine1: '#162, Seppings Road, Bharathinagar',
+      addressLine2: 'Bengaluru, Karnataka – 560001, India',
       cityRegion: 'Bengaluru, Karnataka, India',
+      fullAddress: '#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India.',
       whatsappNumber: '917676896491',
       businessHours: 'Monday – Saturday | Hours to be confirmed',
+      googleMapsUrl: 'https://maps.app.goo.gl/zP6ai9B2p2BdtfiFA',
+      googleMapsEmbedUrl:
+        'https://maps.google.com/maps?q=12.9916397,77.6096267&z=17&output=embed',
     },
     backendNotice:
       'Your enquiry details are not stored or submitted to a website server. Choosing WhatsApp or Email prepares your enquiry so you can review and complete sending directly in your own application.',
