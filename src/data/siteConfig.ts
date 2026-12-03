@@ -85,7 +85,7 @@ export const siteConfig: SiteConfig = {
   brand: {
     name: 'ZS Property Consultants',
     shortMark: 'ZS',
-    tagline: 'Property Consultancy & Business Solutions',
+    tagline: 'Property & Real Estate Consultancy',
     logo: {
       src: officialBadgeLogo,
       alt: 'ZS Property Consultants Logo',
@@ -95,7 +95,7 @@ export const siteConfig: SiteConfig = {
     eyebrow: 'Bengaluru, Karnataka • Real Estate Consultancy',
     headline: 'Building Trust. Creating Property Opportunities.',
     supportingText:
-      'Professional property consultancy, trusted guidance and business solutions designed around your needs.',
+      'Property Expertise. Professional Guidance. Trusted Management. Real estate consultancy and property coordination in Bengaluru.',
     primaryCtaLabel: 'Explore Our Services',
     secondaryCtaLabel: 'Contact Us',
     backgroundImage: '/images/hero-bengaluru-residence.jpg',
@@ -120,9 +120,9 @@ export const siteConfig: SiteConfig = {
           'An independent property consultancy operating in Bengaluru, Karnataka, dedicated to ethical real-estate advisory and organized client support.',
       },
       {
-        title: 'Business Approach',
+        title: 'Consultancy Approach',
         description:
-          'We combine local market familiarity with disciplined workflow coordination, ensuring enquiries, visits, and paperwork progress smoothly.',
+          'We combine local Bengaluru market familiarity with disciplined property coordination, ensuring enquiries, site visits, and paperwork progress smoothly.',
       },
       {
         title: 'Commitment to Transparency',
@@ -138,19 +138,19 @@ export const siteConfig: SiteConfig = {
     vision: {
       title: 'Our Vision',
       statement:
-        'To be a trusted name in Bengaluru property consultancy, recognized for integrity, structured operations, and modern client-focused business solutions.',
+        'To be a trusted name in Bengaluru property and real estate consultancy, recognized for integrity, transparent guidance, and dependable client coordination.',
     },
     mission: {
       title: 'Our Mission',
       statement:
-        'To deliver attentive property advisory, dependable coordination, and purposeful digital initiatives that simplify how clients evaluate and complete property transactions.',
+        'To deliver attentive property advisory, transparent buyer and seller coordination, and reliable documentation and registration support across Bengaluru real estate.',
     },
   },
   contact: {
     eyebrow: 'Contact Us',
     title: 'Begin a Conversation With Our Consultancy',
     description:
-      'Reach out regarding residential or commercial property buying, selling, resale, documentation coordination, or our digital initiatives.',
+      'Reach out regarding residential or commercial property buying, selling, resale, investment consultancy, documentation, registration assistance, or general property consultation in Bengaluru.',
     details: {
       // Configure official business details below before production launch.
       phoneDisplay: '+91 76768 96491',
@@ -171,7 +171,7 @@ export const siteConfig: SiteConfig = {
   },
   footer: {
     summary:
-      'ZS Property Consultants provides structured real-estate consultancy, coordination, and emerging digital solutions from Bengaluru, Karnataka.',
+      'ZS Property Consultants is a property and real estate consultancy in Bengaluru, Karnataka, providing property buying, selling, resale, investment consultancy, documentation, and registration coordination.',
     legalNote:
       'Consultancy services do not constitute formal legal representation or guaranteed investment returns. Clients are encouraged to obtain independent legal verification where required.',
     copyrightOwner: 'ZS Property Consultants',

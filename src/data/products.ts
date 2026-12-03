@@ -18,28 +18,28 @@ export interface ProductItem {
 }
 
 export const productsSectionMeta = {
-  eyebrow: 'Products & Digital Initiatives',
-  title: 'Purpose-Built Initiatives Beyond Advisory',
+  eyebrow: 'Property Initiatives',
+  title: 'Focused Initiatives Supporting Property Guidance',
   description:
-    'Alongside property consultancy, ZS Property Consultants is building practical digital initiatives designed to strengthen coordination and service clarity. Statuses below reflect current development progress.',
+    'Alongside direct real estate advisory, ZS Property Consultants is developing ZS Connect to strengthen property enquiry communication and client coordination. Statuses below reflect current progress.',
 };
 
 /**
- * Extend this array as new confirmed products or digital initiatives are introduced.
+ * Extend this array only as new confirmed property-related initiatives are introduced.
  * Keep status strictly accurate ('In Development' | 'Under Maintenance' | 'Coming Soon' | 'Available').
  */
 export const productsData: ProductItem[] = [
   {
     id: 'zs-connect-platform',
     name: 'ZS Connect',
-    category: 'Official Digital Initiative',
+    category: 'Official Property Initiative',
     description:
-      'An official digital project under ZS Property Consultants, structured to support organized property communication and consultancy workflows.',
+      'An official property coordination initiative under ZS Property Consultants, structured to organize property enquiries, client communication, and real-estate consultation workflows.',
     status: 'In Development',
     image: '/images/zs-connect-architecture.jpg',
     imageAlt: 'Modern architectural geometry representing the ZS Connect initiative',
     externalUrl: '#zs-connect',
     externalUrlLabel: 'View Project Overview',
-    highlights: ['Flagship ZS initiative', 'Structured architecture'],
+    highlights: ['Flagship ZS property initiative', 'Organized enquiry coordination'],
   },
 ];

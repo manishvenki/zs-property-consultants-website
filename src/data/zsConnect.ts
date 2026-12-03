@@ -32,28 +32,28 @@ export interface ZSConnectConfig {
 export const zsConnectData: ZSConnectConfig = {
   eyebrow: 'Official Initiative • ZS Property Consultants',
   title: 'ZS Connect',
-  subtitle: 'A Dedicated Digital Initiative by ZS Property Consultants',
+  subtitle: 'An Official Property Initiative by ZS Property Consultants',
   status: 'In Development',
   introduction:
-    'ZS Connect is an official project under ZS Property Consultants, created to bring greater structure, clarity, and continuity to how property consultancy interactions and business workflows are coordinated.',
+    'ZS Connect is an official project under ZS Property Consultants, created to bring greater structure, clarity, and continuity to property enquiries, client coordination, and real-estate consultation workflows.',
   purposeTitle: 'Project Purpose',
   purposeText:
-    'Designed around real operational needs observed in Bengaluru property advisory—organizing enquiries, aligning stakeholders, and supporting disciplined communication without unnecessary complexity.',
+    'Designed around real operational needs observed in Bengaluru property consultancy—organizing property enquiries, aligning buyers and sellers, and supporting disciplined communication without unnecessary complexity.',
   visionTitle: 'Long-Term Vision',
   visionText:
-    'To evolve responsibly alongside ZS Property Consultants’ core advisory practice as a dependable digital companion for transparent property coordination.',
+    'To evolve alongside ZS Property Consultants’ real estate advisory practice as a dependable companion for transparent property coordination and client communication.',
   highlights: [
     {
       label: 'Identity',
       title: 'Built Under ZS Property Consultants',
       description:
-        'Governed by the same principles of discretion, accuracy, and client-first accountability that define our consultancy practice.',
+        'Governed by the same principles of discretion, accuracy, and client-first accountability that define our property consultancy.',
     },
     {
       label: 'Focus',
-      title: 'Structured Operational Alignment',
+      title: 'Property Enquiry & Visit Alignment',
       description:
-        'Conceived to organize property-related information flows, follow-ups, and consultation touchpoints cleanly.',
+        'Conceived to organize property-related information, follow-ups, and consultation touchpoints cleanly.',
     },
     {
       label: 'Progress',
@@ -64,9 +64,9 @@ export const zsConnectData: ZSConnectConfig = {
   ],
   featureFramework: [
     {
-      title: 'Structured Enquiry & Request Handling',
+      title: 'Structured Property Enquiry Handling',
       description:
-        'A clean framework intended to keep property enquiries and consultation follow-ups well organized.',
+        'A clean framework intended to keep buying, selling, resale, and consultation enquiries well organized.',
     },
     {
       title: 'Clear Property Information Presentation',
@@ -74,9 +74,9 @@ export const zsConnectData: ZSConnectConfig = {
         'Focused on structured, readable property briefs and milestone visibility rather than cluttered marketplace noise.',
     },
     {
-      title: 'Consultancy-Aligned Coordination',
+      title: 'Consultancy-Aligned Client Coordination',
       description:
-        'Tailored specifically to support ZS Property Consultants’ advisory workflows and client communication standards.',
+        'Tailored specifically to support ZS Property Consultants’ real-estate advisory workflows and client communication standards.',
     },
   ],
   image: '/images/zs-connect-architecture.jpg',

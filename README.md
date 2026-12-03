@@ -13,29 +13,29 @@
 
 ![ZS Property Consultants Homepage](docs/screenshots/homepage.png)
 
-ZS Property Consultants is the official static corporate website for a Bengaluru-based real-estate consultancy, engineered with React, TypeScript, Vite, and Tailwind CSS to present the firm's advisory practice, operational coordination scope, official **ZS Connect** initiative, interactive office location map, and privacy-preserving WhatsApp and email enquiry workflows under a cohesive Modern South Indian Luxury visual identity.
+An official corporate website for **ZS Property Consultants**, a property and real estate consultancy based in Bengaluru, Karnataka, India, showcasing its property services, consultancy activities, client coordination, and approved property initiatives—built with React, TypeScript, Vite, and Tailwind CSS under a Modern South Indian Luxury visual identity.
 
 ---
 
 ## Project Overview
 
-This repository delivers a production-ready, frontend-only corporate web presence for **ZS Property Consultants** in Bengaluru, Karnataka, India. It is intentionally architected without a backend server, database, CRM, or property marketplace, prioritizing clear communication, fast static delivery, accessible navigation, and direct client contact channels.
+This repository delivers a static, frontend-only corporate website for **ZS Property Consultants**, focused exclusively on **Property & Real Estate Consultancy** in Bengaluru, Karnataka, India. It is intentionally architected without a backend server, database, CRM, or property marketplace, prioritizing clear property guidance, accessible navigation, an interactive office location map, and direct WhatsApp and email enquiry channels.
 
 ---
 
 ## Company Background
 
-Operating from Bharathinagar in central Bengaluru (`#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India`), **ZS Property Consultants** provides structured real-estate advisory and coordination across residential and commercial property engagements. The consultancy emphasizes transparent dialogue, accurate property information handling, and attentive coordination from initial discovery through documentation readiness and registration scheduling—without acting as formal legal counsel or guaranteeing financial returns.
+Operating from Bharathinagar in central Bengaluru (`#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India`), **ZS Property Consultants** provides structured property consultancy and real estate guidance across residential and commercial property engagements. The firm emphasizes transparent dialogue, accurate property information coordination, and attentive support from initial discovery through documentation readiness and registration assistance—without acting as formal legal counsel or guaranteeing financial returns.
 
 ---
 
 ## Website Objectives
 
-- **Establish Official Digital Presence:** Communicate the brand identity, consultancy scope, vision, and mission of ZS Property Consultants cleanly across desktop, tablet, and mobile viewports.
-- **Clarify Services & Operations:** Present all six core advisory services and six operational coordination areas with accurate scope boundaries.
-- **Showcase Official Initiatives:** Highlight **ZS Connect**, the company's dedicated digital initiative currently in development, without inflating capabilities or displaying unplanned placeholders.
-- **Enable Direct Client Contact:** Provide a validated frontend enquiry workflow that prepares structured WhatsApp and email drafts alongside an interactive Google Maps office locator and one-click **Get Directions** link.
-- **Maintain Zero-Server Deployment Readiness:** Deploy cleanly as a pure static bundle to Vercel, Netlify, or Cloudflare Pages with zero environment secrets or backend dependencies.
+- **Establish Property Consultancy Identity:** Communicate ZS Property Consultants' positioning, advisory scope, vision, and mission clearly across desktop, tablet, and mobile viewports.
+- **Clarify Approved Property Services:** Present all seven property consultancy services and six property coordination areas with transparent scope boundaries.
+- **Present Approved Property Initiatives:** Showcase **ZS Connect**, an official property coordination initiative under ZS Property Consultants, accurately reflecting its development status.
+- **Enable Direct Property Enquiries:** Provide a validated frontend enquiry workflow that prepares structured WhatsApp and email drafts alongside an interactive Google Maps office locator and one-click **Get Directions** link.
+- **Maintain Static Deployment Readiness:** Deploy cleanly as a pure static bundle to Vercel, Netlify, or Cloudflare Pages with zero environment secrets or backend dependencies.
 
 ---
 
@@ -43,14 +43,14 @@ Operating from Bharathinagar in central Bengaluru (`#162, Seppings Road, Bharath
 
 | Section | Anchor | Component | Purpose |
 | :--- | :--- | :--- | :--- |
-| **Home (Hero)** | `#home` | [Hero.tsx](src/components/Hero.tsx) | Architectural twilight hero introducing brand positioning and primary CTAs |
-| **About Us** | `#about` | [AboutSection.tsx](src/sections/AboutSection.tsx) | Company background, four philosophy pillars, Vision, and Mission |
-| **Our Services** | `#services` | [ServicesSection.tsx](src/sections/ServicesSection.tsx) | Six consultancy service cards with expandable scope notes and enquiry pre-selection |
-| **What We Manage** | `#management` | [ManagementSection.tsx](src/sections/ManagementSection.tsx) | Six operational coordination areas managed during client engagements |
-| **Our Products** | `#products` | [ProductsSection.tsx](src/sections/ProductsSection.tsx) | Digital initiatives catalog featuring **ZS Connect** (`In Development`) |
-| **ZS Connect** | `#zs-connect` | [ZSConnectSection.tsx](src/sections/ZSConnectSection.tsx) | Dedicated executive showcase for the official ZS Connect initiative |
-| **Why Choose ZS** | `#why-choose-us` | [WhyChooseUsSection.tsx](src/sections/WhyChooseUsSection.tsx) | Six principle-led consultancy commitments |
-| **Contact & Map** | `#contact` / `#visit-office` | [ContactSection.tsx](src/components/ContactSection.tsx) | Office channels, validated Business Enquiry Form, and interactive Google Map |
+| **Home (Hero)** | `#home` | [Hero.tsx](src/components/Hero.tsx) | Architectural twilight hero communicating property & real estate consultancy positioning |
+| **About Us** | `#about` | [AboutSection.tsx](src/sections/AboutSection.tsx) | Company background, consultancy philosophy pillars, Vision, and Mission |
+| **Our Services** | `#services` | [ServicesSection.tsx](src/sections/ServicesSection.tsx) | All seven approved property consultancy services with expandable scope notes and enquiry pre-selection |
+| **What We Manage** | `#management` | [ManagementSection.tsx](src/sections/ManagementSection.tsx) | Six property coordination areas covering enquiries, buyer/seller alignment, site visits, and documentation |
+| **Our Products** | `#products` | [ProductsSection.tsx](src/sections/ProductsSection.tsx) | Property initiatives section featuring **ZS Connect** (`In Development`) |
+| **ZS Connect** | `#zs-connect` | [ZSConnectSection.tsx](src/sections/ZSConnectSection.tsx) | Dedicated overview of the official **ZS Connect** property coordination initiative |
+| **Why Choose ZS** | `#why-choose-us` | [WhyChooseUsSection.tsx](src/sections/WhyChooseUsSection.tsx) | Six principle-led property consultancy commitments |
+| **Contact & Map** | `#contact` / `#visit-office` | [ContactSection.tsx](src/components/ContactSection.tsx) | Office contact details, validated property enquiry form, and interactive Google Map |
 
 ---
 
@@ -64,6 +64,7 @@ Defined centrally in [src/data/services.ts](src/data/services.ts):
 4. **Property Investment Consultancy** — Objective Bengaluru micro-market context and use-case evaluation (informational guidance only; no return guarantees).
 5. **Property Documentation** — Administrative checklist organization, supporting record tracking, and structured handover coordination (not legal representation).
 6. **Property Registration Assistance** — Pre-registration readiness, appointment scheduling, logistical coordination, and post-registration tracking support.
+7. **General Property Consultation** — Exploratory one-on-one discussions covering Bengaluru locality options, property process timelines, and next steps.
 
 ---
 
@@ -73,7 +74,7 @@ Defined centrally in [src/data/services.ts](src/data/services.ts):
 - **Sticky Three-Zone Navigation:** Desktop navbar ([Navbar.tsx](src/components/Navbar.tsx)) featuring brand lockup (left), active-tracked section links (center), and **Business Enquiry** CTA (right), plus a mobile overlay drawer with `Escape` key handling, click-outside backdrop dismissal, and background scroll locking.
 - **Floating Back-to-Top Control:** Reusable [BackToTopButton.tsx](src/components/BackToTopButton.tsx) appearing after scrolling `300px`, layered at `z-30` with desktop hover tooltip and `prefers-reduced-motion` support.
 - **Accessible Motion & Optimized Media:** [MotionReveal.tsx](src/components/MotionReveal.tsx) respects system reduced-motion preferences, [SafeImage.tsx](src/components/SafeImage.tsx) serves WebP images with progressive JPEG fallbacks and error states, and below-the-fold sections lazy-load via `React.lazy`.
-- **SEO, Manifest & Structured Data:** Configured in [index.html](index.html) with page title, meta description, `theme-color` (`#171717`), `robots`, Open Graph, Twitter/X card tags, `manifest.webmanifest`, and verified `RealEstateAgent` JSON-LD structured data.
+- **SEO, Manifest & Structured Data:** Configured in [index.html](index.html) with page title (`ZS Property Consultants | Property & Real Estate Consultancy in Bengaluru`), property consultancy meta description, `theme-color` (`#171717`), `robots`, Open Graph, Twitter/X card tags, `manifest.webmanifest`, and verified `RealEstateAgent` JSON-LD structured data.
 
 ---
 
@@ -370,6 +371,8 @@ Before launching on a custom production domain, update the canonical URL placeho
 | Detail | Value |
 | :--- | :--- |
 | **Company** | ZS Property Consultants |
+| **Industry** | Property & Real Estate Consultancy |
+| **Positioning** | Property Expertise. Professional Guidance. Trusted Management. |
 | **Location** | `#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India` |
 | **Business Phone & WhatsApp** | `+91 76768 96491` |
 | **Official Email** | `zspropertyconsultants76@gmail.com` |

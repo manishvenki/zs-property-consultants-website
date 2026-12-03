@@ -121,3 +121,21 @@ export const servicesData: ServiceItem[] = [
     icon: 'landmark',
   },
 ];
+
+export const generalConsultationService: ServiceItem = {
+  id: 'general-property-consultation',
+  number: '07',
+  title: 'General Property Consultation',
+  shortDescription:
+    'Dedicated one-on-one real estate consultation for clients seeking clarity on residential or commercial property options, transaction processes, or next steps in Bengaluru.',
+  detailedScope:
+    'Whether you are evaluating your initial requirements, comparing localities, or planning timelines for buying, selling, or documentation, we offer calm, structured property guidance tailored to your situation.',
+  keyFocusAreas: [
+    'Exploratory property discussions & requirement clarification',
+    'Overview of Bengaluru locality options and process timelines',
+    'Guidance on choosing the right property service pathway',
+  ],
+  advisoryNote:
+    'General property consultations provide informational guidance only and do not constitute formal legal representation.',
+  icon: 'building-2',
+};
