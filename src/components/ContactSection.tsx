@@ -125,18 +125,20 @@ export function ContactSection({ preselectedSubject }: ContactSectionProps) {
                     </div>
                   </div>
 
-                  {/* Business Hours */}
-                  <div className="flex items-start gap-4">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#D4AF37]/45 bg-[#171717] text-[#D4AF37]">
-                      <Clock className="h-4 w-4" aria-hidden="true" />
+                  {/* Business Hours (rendered when confirmed) */}
+                  {details.businessHours ? (
+                    <div className="flex items-start gap-4">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#D4AF37]/45 bg-[#171717] text-[#D4AF37]">
+                        <Clock className="h-4 w-4" aria-hidden="true" />
+                      </div>
+                      <div>
+                        <dt className="text-xs font-semibold uppercase tracking-[0.15em] text-[#777777]">
+                          Consultation Hours
+                        </dt>
+                        <dd className="mt-1 text-sm text-[#171717]">{details.businessHours}</dd>
+                      </div>
                     </div>
-                    <div>
-                      <dt className="text-xs font-semibold uppercase tracking-[0.15em] text-[#777777]">
-                        Consultation Hours
-                      </dt>
-                      <dd className="mt-1 text-sm text-[#171717]">{details.businessHours}</dd>
-                    </div>
-                  </div>
+                  ) : null}
                 </dl>
               </div>
 

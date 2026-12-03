@@ -149,10 +149,6 @@ export function ZSConnectSection({ onEnquireZSConnect }: ZSConnectSectionProps) 
                     ))}
                   </div>
                 </div>
-
-                <p className="mt-8 border border-[#F5F0E6]/10 bg-[#171717]/75 p-4 text-[11px] leading-relaxed text-[#F5F0E6]/65">
-                  {zsConnectData.configNote}
-                </p>
               </div>
             </div>
           </div>

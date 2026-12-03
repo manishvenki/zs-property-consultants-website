@@ -1,0 +1,26 @@
+{
+  "name": "ZS Property Consultants",
+  "short_name": "ZS Property",
+  "description": "ZS Property Consultants offers professional property buying, selling, resale, investment consultancy, documentation and registration assistance in Bengaluru, Karnataka.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

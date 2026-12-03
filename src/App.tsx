@@ -1,16 +1,35 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { AboutSection } from './sections/AboutSection';
-import { ServicesSection } from './sections/ServicesSection';
-import { ManagementSection } from './sections/ManagementSection';
-import { ProductsSection } from './sections/ProductsSection';
-import { ZSConnectSection } from './sections/ZSConnectSection';
-import { WhyChooseUsSection } from './sections/WhyChooseUsSection';
-import { ContactSection } from './components/ContactSection';
-import { Footer } from './components/Footer';
-import { BackToTopButton } from './components/BackToTopButton';
+
+const AboutSection = lazy(() =>
+  import('./sections/AboutSection').then((m) => ({ default: m.AboutSection }))
+);
+const ServicesSection = lazy(() =>
+  import('./sections/ServicesSection').then((m) => ({ default: m.ServicesSection }))
+);
+const ManagementSection = lazy(() =>
+  import('./sections/ManagementSection').then((m) => ({ default: m.ManagementSection }))
+);
+const ProductsSection = lazy(() =>
+  import('./sections/ProductsSection').then((m) => ({ default: m.ProductsSection }))
+);
+const ZSConnectSection = lazy(() =>
+  import('./sections/ZSConnectSection').then((m) => ({ default: m.ZSConnectSection }))
+);
+const WhyChooseUsSection = lazy(() =>
+  import('./sections/WhyChooseUsSection').then((m) => ({ default: m.WhyChooseUsSection }))
+);
+const ContactSection = lazy(() =>
+  import('./components/ContactSection').then((m) => ({ default: m.ContactSection }))
+);
+const Footer = lazy(() =>
+  import('./components/Footer').then((m) => ({ default: m.Footer }))
+);
+const BackToTopButton = lazy(() =>
+  import('./components/BackToTopButton').then((m) => ({ default: m.BackToTopButton }))
+);
 
 export function App() {
   const [selectedEnquirySubject, setSelectedEnquirySubject] = useState<string>('');
@@ -29,18 +48,22 @@ export function App() {
         <Navbar />
         <main id="main-content">
           <Hero />
-          <AboutSection />
-          <ServicesSection onEnquireService={handleNavigateToContact} />
-          <ManagementSection />
-          <ProductsSection />
-          <ZSConnectSection
-            onEnquireZSConnect={() => handleNavigateToContact('ZS Connect Initiative')}
-          />
-          <WhyChooseUsSection />
-          <ContactSection preselectedSubject={selectedEnquirySubject} />
+          <Suspense fallback={<div className="min-h-[40vh] bg-[#171717]" aria-hidden="true" />}>
+            <AboutSection />
+            <ServicesSection onEnquireService={handleNavigateToContact} />
+            <ManagementSection />
+            <ProductsSection />
+            <ZSConnectSection
+              onEnquireZSConnect={() => handleNavigateToContact('ZS Connect Initiative')}
+            />
+            <WhyChooseUsSection />
+            <ContactSection preselectedSubject={selectedEnquirySubject} />
+          </Suspense>
         </main>
-        <Footer />
-        <BackToTopButton threshold={300} />
+        <Suspense fallback={null}>
+          <Footer />
+          <BackToTopButton threshold={300} />
+        </Suspense>
       </div>
     </MotionConfig>
   );

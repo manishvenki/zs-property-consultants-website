@@ -66,7 +66,6 @@ export interface SiteConfig {
       title: string;
       statement: string;
     };
-    configurableNote: string;
   };
   contact: {
     eyebrow: string;
@@ -146,8 +145,6 @@ export const siteConfig: SiteConfig = {
       statement:
         'To deliver attentive property advisory, dependable coordination, and purposeful digital initiatives that simplify how clients evaluate and complete property transactions.',
     },
-    configurableNote:
-      'Company registration details, leadership profiles, and specific corporate credentials can be updated centrally in siteConfig.ts as finalized.',
   },
   contact: {
     eyebrow: 'Contact Us',
@@ -164,7 +161,7 @@ export const siteConfig: SiteConfig = {
       cityRegion: 'Bengaluru, Karnataka, India',
       fullAddress: '#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India.',
       whatsappNumber: '917676896491',
-      businessHours: 'Monday – Saturday | Hours to be confirmed',
+      businessHours: '',
       googleMapsUrl: 'https://maps.app.goo.gl/zP6ai9B2p2BdtfiFA',
       googleMapsEmbedUrl:
         'https://maps.google.com/maps?q=12.9916397,77.6096267&z=17&output=embed',

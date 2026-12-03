@@ -75,7 +75,9 @@ export function Footer() {
                   </a>
                 </p>
               ) : null}
-              <p className="pt-1 text-xs text-[#F5F0E6]/60">{contact.details.businessHours}</p>
+              {contact.details.businessHours ? (
+                <p className="pt-1 text-xs text-[#F5F0E6]/60">{contact.details.businessHours}</p>
+              ) : null}
             </div>
           </div>
         </div>

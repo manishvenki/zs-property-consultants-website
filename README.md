@@ -72,8 +72,8 @@ Defined centrally in [src/data/services.ts](src/data/services.ts):
 - **Official Badge Branding & Favicons:** Renders [ZS Property Consultants Badge.png](src/logo/ZS%20Property%20Consultants%20Badge.png) with `object-contain` across the navbar, footer, and contact card, paired with `16×16`, `32×32`, `180×180` Apple touch icons, multi-resolution `favicon.ico`, and a `1200×630` Open Graph card ([og-image.png](public/og-image.png)).
 - **Sticky Three-Zone Navigation:** Desktop navbar ([Navbar.tsx](src/components/Navbar.tsx)) featuring brand lockup (left), active-tracked section links (center), and **Business Enquiry** CTA (right), plus a mobile overlay drawer with `Escape` key handling, click-outside backdrop dismissal, and background scroll locking.
 - **Floating Back-to-Top Control:** Reusable [BackToTopButton.tsx](src/components/BackToTopButton.tsx) appearing after scrolling `300px`, layered at `z-30` with desktop hover tooltip and `prefers-reduced-motion` support.
-- **Accessible Motion & Image Fallbacks:** [MotionReveal.tsx](src/components/MotionReveal.tsx) respects system reduced-motion preferences, and [SafeImage.tsx](src/components/SafeImage.tsx) provides layout-stable fallbacks if an image fails to load.
-- **SEO & Social Metadata:** Configured in [index.html](index.html) with page title, meta description, `theme-color` (`#171717`), `robots`, Open Graph, and Twitter/X card tags.
+- **Accessible Motion & Optimized Media:** [MotionReveal.tsx](src/components/MotionReveal.tsx) respects system reduced-motion preferences, [SafeImage.tsx](src/components/SafeImage.tsx) serves WebP images with progressive JPEG fallbacks and error states, and below-the-fold sections lazy-load via `React.lazy`.
+- **SEO, Manifest & Structured Data:** Configured in [index.html](index.html) with page title, meta description, `theme-color` (`#171717`), `robots`, Open Graph, Twitter/X card tags, `manifest.webmanifest`, and verified `RealEstateAgent` JSON-LD structured data.
 
 ---
 
@@ -171,16 +171,17 @@ Implemented in [src/components/BusinessEnquiryForm.tsx](src/components/BusinessE
 docs/
   screenshots/                         # Verified production desktop & mobile screenshots
 public/
-  images/                              # Architectural photography assets
-  logos/                               # Notes for additional logo assets
+  images/                              # WebP & progressive JPEG architectural photography
   _headers                             # Security headers for Netlify & Cloudflare Pages
+  _redirects                           # SPA fallback rewrite for Cloudflare Pages
   apple-touch-icon.png                 # 180x180 official badge touch icon
   favicon-16x16.png                    # 16x16 official badge favicon
   favicon-32x32.png                    # 32x32 official badge favicon
   favicon.ico                          # Multi-size ICO (16x16 + 32x32) from official badge
+  manifest.webmanifest                 # Web app manifest referencing official badge icons
   og-image.png                         # 1200x630 branded Open Graph / X social card
   robots.txt                           # Search crawler directives
-  sitemap.xml                          # Base sitemap (update canonical URL before launch)
+  sitemap.xml                          # Domain-ready sitemap placeholder
 src/
   components/
     BackToTopButton.tsx                # Floating circular Back-to-Top button
@@ -192,7 +193,7 @@ src/
     MotionReveal.tsx                   # Reduced-motion-aware scroll entrance wrapper
     Navbar.tsx                         # Sticky responsive desktop/mobile navigation bar
     ProductCard.tsx                    # Product / initiative card (vertical & horizontal)
-    SafeImage.tsx                      # Lazy-loading image with error fallback UI
+    SafeImage.tsx                      # Picture/WebP lazy-loading image with fallback UI
     SectionHeading.tsx                 # Editorial heading with Royal Gold hairline accent
     ServiceCard.tsx                    # Expandable service card with Enquire CTA
   data/
@@ -218,14 +219,15 @@ src/
     ZSConnectSection.tsx
   styles/
     index.css                          # Tailwind CSS v4 @theme tokens & accessibility base styles
-  App.tsx
+  App.tsx                              # Root app with lazy-loaded below-the-fold sections
   main.tsx
-index.html                             # SEO metadata, favicons, & Google Fonts
-netlify.toml                           # Netlify build & header config
+.env.example                           # Environment guidance (no secrets required)
+index.html                             # SEO metadata, JSON-LD, favicons, & Google Fonts
+netlify.toml                           # Netlify build, SPA redirect, & header config
 package.json                           # Project dependencies & npm scripts
 tsconfig.json                          # Strict TypeScript config
-vercel.json                            # Vercel build & header config
-vite.config.ts                         # Vite plugins, LAN host config, & build output
+vercel.json                            # Vercel build, SPA rewrite, & header config
+vite.config.ts                         # Vite plugins, LAN host, chunking, & build output
 ```
 
 ---
@@ -308,9 +310,7 @@ When Vite starts, it detects your computer's local IPv4 address dynamically and 
 
 ## Environment Configuration
 
-This project uses **zero `.env` environment variables** and requires **no API keys or secrets**.
-
-All business identity, official contact channels, map links, services, and initiative metadata are configured in source-controlled TypeScript data files:
+This project uses **zero required `.env` environment variables** and requires **no API keys or secrets** (see [.env.example](.env.example)). All business identity, official contact channels, map links, services, and initiative metadata are configured in source-controlled TypeScript data files:
 
 - [src/data/siteConfig.ts](src/data/siteConfig.ts) — Official badge import, phone (`+91 76768 96491`), email (`zspropertyconsultants76@gmail.com`), WhatsApp (`917676896491`), office address, and Google Maps URLs.
 - [src/data/services.ts](src/data/services.ts) — Consultancy service items.
@@ -342,7 +342,7 @@ Because `dist/` is a self-contained static site with no server runtime, deploy d
 
 - **Vercel:** Configured via [vercel.json](vercel.json) (`framework: "vite"`, `buildCommand: "npm run build"`, `outputDirectory: "dist"`, security headers included).
 - **Netlify:** Configured via [netlify.toml](netlify.toml) (`command = "npm run build"`, `publish = "dist"`, security headers included).
-- **Cloudflare Pages:** Set build command to `npm run build` and output directory to `dist` ([public/\_headers](public/_headers) supplies response security headers).
+- **Cloudflare Pages:** Set build command to `npm run build` and output directory to `dist` ([public/\_headers](public/_headers) supplies security headers and [public/\_redirects](public/_redirects) handles SPA fallback rewrites).
 
 Before launching on a custom production domain, update the canonical URL placeholder in [index.html](index.html) and [public/sitemap.xml](public/sitemap.xml).
 

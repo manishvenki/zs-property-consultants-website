@@ -27,7 +27,6 @@ export interface ZSConnectConfig {
    */
   externalProjectUrl: string;
   ctaLabel: string;
-  configNote: string;
 }
 
 export const zsConnectData: ZSConnectConfig = {
@@ -85,6 +84,4 @@ export const zsConnectData: ZSConnectConfig = {
     'Contemporary stone and bronze-tinted glass Bengaluru architecture representing ZS Connect',
   externalProjectUrl: '',
   ctaLabel: 'Enquire About ZS Connect',
-  configNote:
-    'Confirmed capabilities, public URL, and release milestones can be updated centrally in src/data/zsConnect.ts once finalized by leadership.',
 };
