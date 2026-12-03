@@ -1,104 +1,214 @@
-# ZS Property Consultants — Corporate Website
+# ZS Property Consultants
 
-Official frontend corporate website for **ZS Property Consultants**, a real-estate consultancy based in Bengaluru, Karnataka, India.
+**Property Expertise. Professional Guidance. Trusted Management.**
 
-Designed with a **Modern South Indian Luxury** aesthetic (Theme 03), this static web application communicates the consultancy's corporate identity, property advisory services, operational coordination areas, and the official **ZS Connect** initiative—without any backend, database, property marketplace, or browser-side customer data storage.
+[![React](https://img.shields.io/badge/React-19.3.1-171717?style=flat-square&logo=react&logoColor=D4AF37)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-171717?style=flat-square&logo=typescript&logoColor=D4AF37)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8.4.1-171717?style=flat-square&logo=vite&logoColor=D4AF37)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3.5-171717?style=flat-square&logo=tailwindcss&logoColor=D4AF37)](https://tailwindcss.com/)
+[![Lucide Icons](https://img.shields.io/badge/Lucide_React-1.86.0-171717?style=flat-square)](https://lucide.dev/)
+[![Motion](https://img.shields.io/badge/Motion-14.14.0-171717?style=flat-square)](https://motion.dev/)
+
+**Repository:** [https://github.com/manishvenki/zs-property-consultants-website](https://github.com/manishvenki/zs-property-consultants-website)
 
 ![ZS Property Consultants Homepage](docs/screenshots/homepage.png)
 
----
-
-## Website Showcase
-
-| Services Overview | Official ZS Connect Project |
-| :---: | :---: |
-| ![Our Services Section](docs/screenshots/services.png) | ![ZS Connect Section](docs/screenshots/zs-connect.png) |
-
-| Contact & Business Enquiry | Mobile Responsive View |
-| :---: | :---: |
-| ![Contact & Business Enquiry Section](docs/screenshots/contact.png) | ![Mobile Homepage Layout](docs/screenshots/mobile.png) |
+ZS Property Consultants is the official static corporate website for a Bengaluru-based real-estate consultancy, engineered with React, TypeScript, Vite, and Tailwind CSS to present the firm's advisory practice, operational coordination scope, official **ZS Connect** initiative, interactive office location map, and privacy-preserving WhatsApp and email enquiry workflows under a cohesive Modern South Indian Luxury visual identity.
 
 ---
 
-## Key Highlights
+## Project Overview
 
-- **Corporate Presence & Architecture**: Eight alternating Charcoal (`#171717`) and Ivory (`#F5F0E6`) sections covering Home, About Us, Our Services, What We Manage, Our Products & Digital Initiatives, ZS Connect, Why Choose ZS, and Contact Us.
-- **Official Brand Integration**: Displays the official `ZS Property Consultants Badge.png` asset cleanly across the sticky desktop/mobile navbar, footer, contact office card, and browser favicon.
-- **Premium Navigation & Floating Back-to-Top**: Sticky three-zone header with active section tracking, accessible mobile overlay drawer (Escape, click-outside dismissal, and scroll lock), and a floating circular **Back to Top** button ([BackToTopButton.tsx](src/components/BackToTopButton.tsx)).
-- **Frontend-Only Business Enquiry Workflow**:
-  - Client-side validation requiring Full Name, Enquiry Area, Requirement/Message, and at least one valid contact method (Phone Number or Email Address).
-  - Conditional **Enquire via WhatsApp** (`https://wa.me/917676896491?text=...`) and **Enquire via Email** (`mailto:zspropertyconsultants76@gmail.com?subject=...&body=...`) actions based on the visitor's provided contact details, plus a **Copy Enquiry Details** fallback.
-  - Strictly privacy-preserving: never saves enquiry inputs in `localStorage`, `sessionStorage`, or cookies, and clearly informs visitors to press **Send** in WhatsApp or their email client.
-- **LAN Device Testing Ready**: Configured in [vite.config.ts](vite.config.ts) to bind on `0.0.0.0` so mobile and tablet devices on the same Wi-Fi network can preview the site directly.
+This repository delivers a production-ready, frontend-only corporate web presence for **ZS Property Consultants** in Bengaluru, Karnataka, India. It is intentionally architected without a backend server, database, CRM, or property marketplace, prioritizing clear communication, fast static delivery, accessible navigation, and direct client contact channels.
 
 ---
 
-## Brand Identity (Theme 03 — Premium South Indian Luxury)
+## Company Background
 
-| Token | Value | Usage |
-| :--- | :--- | :--- |
-| **Charcoal Black** | `#171717` | Primary dark surfaces, header, footer, primary dark ink |
-| **Royal Gold** | `#D4AF37` | Hairline rules, active navigation accents, primary CTAs |
-| **Ivory** | `#F5F0E6` | Light section backgrounds and primary text on dark surfaces |
-| **Slate Grey** | `#777777` | Secondary body copy on light backgrounds |
-| **Heading Typography** | `Playfair Display` | Editorial display titles and section headings |
-| **Body Typography** | `Poppins` | Body text, navigation links, forms, and UI labels |
+Operating from Bharathinagar in central Bengaluru (`#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India`), **ZS Property Consultants** provides structured real-estate advisory and coordination across residential and commercial property engagements. The consultancy emphasizes transparent dialogue, accurate property information handling, and attentive coordination from initial discovery through documentation readiness and registration scheduling—without acting as formal legal counsel or guaranteeing financial returns.
+
+---
+
+## Website Objectives
+
+- **Establish Official Digital Presence:** Communicate the brand identity, consultancy scope, vision, and mission of ZS Property Consultants cleanly across desktop, tablet, and mobile viewports.
+- **Clarify Services & Operations:** Present all six core advisory services and six operational coordination areas with accurate scope boundaries.
+- **Showcase Official Initiatives:** Highlight **ZS Connect**, the company's dedicated digital initiative currently in development, without inflating capabilities or displaying unplanned placeholders.
+- **Enable Direct Client Contact:** Provide a validated frontend enquiry workflow that prepares structured WhatsApp and email drafts alongside an interactive Google Maps office locator and one-click **Get Directions** link.
+- **Maintain Zero-Server Deployment Readiness:** Deploy cleanly as a pure static bundle to Vercel, Netlify, or Cloudflare Pages with zero environment secrets or backend dependencies.
+
+---
+
+## Website Sections
+
+| Section | Anchor | Component | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Home (Hero)** | `#home` | [Hero.tsx](src/components/Hero.tsx) | Architectural twilight hero introducing brand positioning and primary CTAs |
+| **About Us** | `#about` | [AboutSection.tsx](src/sections/AboutSection.tsx) | Company background, four philosophy pillars, Vision, and Mission |
+| **Our Services** | `#services` | [ServicesSection.tsx](src/sections/ServicesSection.tsx) | Six consultancy service cards with expandable scope notes and enquiry pre-selection |
+| **What We Manage** | `#management` | [ManagementSection.tsx](src/sections/ManagementSection.tsx) | Six operational coordination areas managed during client engagements |
+| **Our Products** | `#products` | [ProductsSection.tsx](src/sections/ProductsSection.tsx) | Digital initiatives catalog featuring **ZS Connect** (`In Development`) |
+| **ZS Connect** | `#zs-connect` | [ZSConnectSection.tsx](src/sections/ZSConnectSection.tsx) | Dedicated executive showcase for the official ZS Connect initiative |
+| **Why Choose ZS** | `#why-choose-us` | [WhyChooseUsSection.tsx](src/sections/WhyChooseUsSection.tsx) | Six principle-led consultancy commitments |
+| **Contact & Map** | `#contact` / `#visit-office` | [ContactSection.tsx](src/components/ContactSection.tsx) | Office channels, validated Business Enquiry Form, and interactive Google Map |
+
+---
+
+## Services Offered
+
+Defined centrally in [src/data/services.ts](src/data/services.ts):
+
+1. **Property Buying Assistance** — Requirement discovery, location shortlisting, coordinated site visits, and structured offer communication across Bengaluru.
+2. **Property Selling Assistance** — Property information organization, enquiry screening, guided viewing schedules, and transparent owner updates.
+3. **Property Resale** — Secondary-market coordination for residential and commercial property transfers and handover alignment.
+4. **Property Investment Consultancy** — Objective Bengaluru micro-market context and use-case evaluation (informational guidance only; no return guarantees).
+5. **Property Documentation** — Administrative checklist organization, supporting record tracking, and structured handover coordination (not legal representation).
+6. **Property Registration Assistance** — Pre-registration readiness, appointment scheduling, logistical coordination, and post-registration tracking support.
+
+---
+
+## Key Implemented Features
+
+- **Official Badge Branding & Favicons:** Renders [ZS Property Consultants Badge.png](src/logo/ZS%20Property%20Consultants%20Badge.png) with `object-contain` across the navbar, footer, and contact card, paired with `16×16`, `32×32`, `180×180` Apple touch icons, multi-resolution `favicon.ico`, and a `1200×630` Open Graph card ([og-image.png](public/og-image.png)).
+- **Sticky Three-Zone Navigation:** Desktop navbar ([Navbar.tsx](src/components/Navbar.tsx)) featuring brand lockup (left), active-tracked section links (center), and **Business Enquiry** CTA (right), plus a mobile overlay drawer with `Escape` key handling, click-outside backdrop dismissal, and background scroll locking.
+- **Floating Back-to-Top Control:** Reusable [BackToTopButton.tsx](src/components/BackToTopButton.tsx) appearing after scrolling `300px`, layered at `z-30` with desktop hover tooltip and `prefers-reduced-motion` support.
+- **Accessible Motion & Image Fallbacks:** [MotionReveal.tsx](src/components/MotionReveal.tsx) respects system reduced-motion preferences, and [SafeImage.tsx](src/components/SafeImage.tsx) provides layout-stable fallbacks if an image fails to load.
+- **SEO & Social Metadata:** Configured in [index.html](index.html) with page title, meta description, `theme-color` (`#171717`), `robots`, Open Graph, and Twitter/X card tags.
+
+---
+
+## Interactive Map Integration
+
+The **Visit Our Office** section inside [src/components/ContactSection.tsx](src/components/ContactSection.tsx) renders an interactive map of the Bengaluru office alongside complete contact details and a direct **Get Directions** button.
+
+![Interactive Google Map Integration](docs/screenshots/map-integration.png)
+
+### Implementation Details
+
+- **Map Provider & Library:** Uses a standard public **Google Maps** `<iframe>` embed with zero third-party mapping NPM packages and zero Google Maps API keys required.
+- **How the Map Is Rendered:** Rendered inside `#visit-office` in [src/components/ContactSection.tsx](src/components/ContactSection.tsx) using a responsive container (`lg:col-span-7` alongside a `lg:col-span-5` office card) with `w-full`, `h-[320px] sm:h-[380px] lg:h-full lg:min-h-[400px]`, `loading="lazy"`, `referrerPolicy="no-referrer-when-downgrade"`, `allowFullScreen`, and an accessible `title` attribute.
+- **Location & Coordinate Configuration:** Stored centrally in [src/data/siteConfig.ts](src/data/siteConfig.ts) under `siteConfig.contact.details`:
+  - `fullAddress`: `#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India.`
+  - `googleMapsUrl`: `https://maps.app.goo.gl/zP6ai9B2p2BdtfiFA`
+  - `googleMapsEmbedUrl`: `https://maps.google.com/maps?q=12.9916397,77.6096267&z=17&output=embed` (coordinates `12.9916397, 77.6096267` resolved directly from the supplied Google Maps share link for `#162, Seppings Rd, Bharathinagar, Bengaluru`).
+- **Pins & Controls:** Displays the red Google Maps location marker directly on Seppings Road along with Google Maps zoom controls, satellite/map layer toggle, fullscreen toggle, and "Open in Maps" link.
+- **Get Directions Action:** The **Get Directions** CTA button opens the exact supplied link (`https://maps.app.goo.gl/zP6ai9B2p2BdtfiFA`) in a new tab with `target="_blank"` and `rel="noopener noreferrer"`.
+- **Responsive Behavior:** Uses a 12-column desktop grid (`5/7` split) that stacks vertically on mobile viewports (`< lg`) with a full-width map and zero horizontal overflow.
+
+---
+
+## Business Enquiry Workflow
+
+Implemented in [src/components/BusinessEnquiryForm.tsx](src/components/BusinessEnquiryForm.tsx) and [src/lib/contactHelpers.ts](src/lib/contactHelpers.ts):
+
+1. **Enquiry Inputs & Validation:** Collects `Full Name` (required), `Enquiry Area` (8 selectable categories, pre-fillable from Services and ZS Connect CTAs), `Phone Number`, `Email Address`, and `Requirement / Message` (required, minimum 15 characters). `validateEnquiryForm()` enforces at least one valid contact method (10–15 digit phone number or valid email address), highlights invalid inputs, clears inline errors dynamically as fields are corrected, and focuses the first invalid field on failed validation.
+2. **Conditional Contact Buttons:**
+   - **Phone number only** → Displays **Enquire via WhatsApp**.
+   - **Email address only** → Displays **Enquire via Email**.
+   - **Both supplied** → Displays both **Enquire via WhatsApp** and **Enquire via Email**.
+   - **Neither supplied** → Displays both actions so attempting either triggers inline contact-method validation.
+3. **Visitor Confirmation & Privacy:** Submitting never transmits data automatically and never stores customer information in `localStorage`, `sessionStorage`, or cookies. Form inputs remain preserved in React state if the visitor returns from WhatsApp or their email client, and a confirmation panel reminds the visitor to press **Send** in their chosen application alongside a **Copy Enquiry Details** fallback button.
+
+---
+
+## WhatsApp Integration
+
+- **Configured Business Number:** `917676896491` (stored centrally in `siteConfig.contact.details.whatsappNumber` and normalized to digits-only international format by `normalizeWhatsAppNumber()`).
+- **URL Construction:** `buildWhatsAppUrl()` builds `https://wa.me/917676896491?text=...` using `encodeURIComponent()` with the structured greeting, visitor name, selected enquiry area, phone, email, and requirement message.
+- **Cross-Device Compatibility:** Supports WhatsApp mobile apps on iOS/Android as well as WhatsApp Web on desktop browsers, and requires the visitor to review and press **Send** inside WhatsApp.
+
+---
+
+## Email Integration
+
+- **Configured Business Email:** `zspropertyconsultants76@gmail.com` (stored centrally in `siteConfig.contact.details.email`).
+- **Draft Generation:** `buildMailtoUrl()` constructs a `mailto:zspropertyconsultants76@gmail.com?subject=...&body=...` link using `encodeURIComponent()` with subject `New Business Enquiry | ZS Property Consultants` and the structured plain-text enquiry body.
+- **Manual Send Confirmation:** Opens the visitor's default email client as a prepared draft so the visitor reviews and clicks **Send** directly; a **Copy Enquiry Details** fallback (with selectable plain-text view if clipboard permissions are restricted) is also provided.
+
+---
+
+## Design System and Theme 03
+
+**Theme 03 — Modern South Indian Luxury**
+
+| Element | Specification |
+| :--- | :--- |
+| **Charcoal Black** | `#171717` (elevated surface `#202020`) |
+| **Royal Gold** | `#D4AF37` (hover accent `#C29B27`) |
+| **Ivory** | `#F5F0E6` (soft card surface `#FAF7F2`) |
+| **Slate Grey** | `#777777` |
+| **Primary Headings** | `Playfair Display` (Google Fonts) |
+| **Body & UI Copy** | `Poppins` (Google Fonts) |
+| **Visual Rhythm** | Strictly alternating Charcoal and Ivory sections with architectural hairline rules |
 
 ---
 
 ## Technology Stack
 
-Verified directly against [package.json](package.json):
-
-- **React** (`^19.3.1`) & **React DOM** (`^19.3.1`)
-- **TypeScript** (`^7.0.2`)
-- **Vite** (`^8.4.1`) & **@vitejs/plugin-react** (`^6.3.1`)
-- **Tailwind CSS** (`^4.3.5`) via `@tailwindcss/vite`
-- **Lucide React** (`^1.86.0`) for UI icons
-- **Motion** (`^14.14.0`, `motion/react`) with `prefers-reduced-motion` support
+| Layer | Package / Tool | Version (`package.json`) |
+| :--- | :--- | :--- |
+| UI Framework | `react`, `react-dom` | `^19.3.1` |
+| Language | `typescript` | `^7.0.2` |
+| Build Tool & Dev Server | `vite`, `@vitejs/plugin-react` | `^8.4.1`, `^6.3.1` |
+| Styling | `tailwindcss`, `@tailwindcss/vite` | `^4.3.5` |
+| Icons | `lucide-react` | `^1.86.0` |
+| Motion & Reduced Motion | `motion` (`motion/react`) | `^14.14.0` |
 
 ---
 
-## Project Structure
+## Project Architecture
+
+- **Data-Driven Configuration (`src/data/`):** All business identity, contact details, Google Maps URLs, service definitions, management areas, products, and ZS Connect content live in typed TypeScript modules so non-structural updates require zero component edits.
+- **Pure Helper Layer (`src/lib/`):** Validation, plain-text enquiry formatting, WhatsApp URL building, and `mailto:` draft generation are isolated in pure, side-effect-free TypeScript functions ([contactHelpers.ts](src/lib/contactHelpers.ts)).
+- **Section & Component Separation (`src/sections/` & `src/components/`):** Page sections compose reusable UI primitives (`SectionHeading`, `MotionReveal`, `SafeImage`, `ServiceCard`, `ProductCard`, `BrandMark`, `BusinessEnquiryForm`, `BackToTopButton`) under [App.tsx](src/App.tsx) wrapped in `<MotionConfig reducedMotion="user">`.
+- **Scroll-Aware Navigation Hook (`src/hooks/`):** [useActiveSection.ts](src/hooks/useActiveSection.ts) tracks section bounding positions and page bottom boundaries to keep navbar active states accurate during manual scrolling and smooth anchor jumps.
+
+---
+
+## Folder Structure
 
 ```text
 docs/
-  screenshots/                         # Verified desktop & mobile screenshots for README
+  screenshots/                         # Verified production desktop & mobile screenshots
 public/
-  images/                              # Centralized architectural photography assets
-  logos/                               # Optional directory for additional logo assets
-  _headers                             # Security headers for Netlify / Cloudflare Pages
-  favicon.ico                          # Legacy favicon fallback
+  images/                              # Architectural photography assets
+  logos/                               # Notes for additional logo assets
+  _headers                             # Security headers for Netlify & Cloudflare Pages
+  apple-touch-icon.png                 # 180x180 official badge touch icon
+  favicon-16x16.png                    # 16x16 official badge favicon
+  favicon-32x32.png                    # 32x32 official badge favicon
+  favicon.ico                          # Multi-size ICO (16x16 + 32x32) from official badge
+  og-image.png                         # 1200x630 branded Open Graph / X social card
   robots.txt                           # Search crawler directives
   sitemap.xml                          # Base sitemap (update canonical URL before launch)
 src/
   components/
-    BackToTopButton.tsx                # Floating Back-to-Top button with scroll visibility
-    BrandMark.tsx                      # Official ZS badge logo + brand wordmark component
-    BusinessEnquiryForm.tsx            # Validated frontend enquiry form (WhatsApp, Email, Copy)
-    ContactSection.tsx                 # Consultancy office channels & enquiry form layout
-    Footer.tsx                         # Corporate footer with navigation & advisory disclaimer
-    Hero.tsx                           # Hero banner with architectural backdrop & CTAs
-    MotionReveal.tsx                   # Subtle scroll reveal respecting reduced-motion settings
-    Navbar.tsx                         # Sticky responsive navigation with active state & mobile drawer
-    ProductCard.tsx                    # Product / digital initiative card (vertical & horizontal)
-    SafeImage.tsx                      # Lazy-loading image component with layout-safe fallback
-    SectionHeading.tsx                 # Editorial section header with Royal Gold accent
-    ServiceCard.tsx                    # Expandable consultancy service card
+    BackToTopButton.tsx                # Floating circular Back-to-Top button
+    BrandMark.tsx                      # Official ZS badge logo + wordmark lockup
+    BusinessEnquiryForm.tsx            # Validated enquiry form (WhatsApp, Email, Copy)
+    ContactSection.tsx                 # Contact channels, enquiry form, & Visit Our Office map
+    Footer.tsx                         # Footer with navigation, address, phone, email, disclaimer
+    Hero.tsx                           # Architectural hero section
+    MotionReveal.tsx                   # Reduced-motion-aware scroll entrance wrapper
+    Navbar.tsx                         # Sticky responsive desktop/mobile navigation bar
+    ProductCard.tsx                    # Product / initiative card (vertical & horizontal)
+    SafeImage.tsx                      # Lazy-loading image with error fallback UI
+    SectionHeading.tsx                 # Editorial heading with Royal Gold hairline accent
+    ServiceCard.tsx                    # Expandable service card with Enquire CTA
   data/
-    management.ts                      # "What We Manage" operational coordination areas
-    navigation.ts                      # Header & footer navigation links
-    products.ts                        # Products & digital initiatives catalog
-    services.ts                        # Six core property consultancy services
-    siteConfig.ts                      # Central brand, logo, About copy, & contact configuration
-    whyChooseUs.ts                     # "Why Choose ZS" trust pillars
-    zsConnect.ts                       # Official ZS Connect project details
+    management.ts                      # Six operational management areas
+    navigation.ts                      # Seven navigation anchor items
+    products.ts                        # Active products & digital initiatives (ZS Connect)
+    services.ts                        # Six consultancy service definitions
+    siteConfig.ts                      # Brand, logo, About copy, contact, & Google Maps config
+    whyChooseUs.ts                     # Six trust pillars
+    zsConnect.ts                       # ZS Connect showcase content
   hooks/
-    useActiveSection.ts                # Scroll-position hook for active navigation highlight
+    useActiveSection.ts                # Active section scroll listener
   lib/
-    contactHelpers.ts                  # Validation, mailto:, and WhatsApp URL builders
+    contactHelpers.ts                  # Form validation, mailto:, & WhatsApp URL builders
   logo/
-    ZS Property Consultants Badge.png  # Official company badge logo asset
+    ZS Property Consultants Badge.png  # Official unmodified company badge asset
   sections/
     AboutSection.tsx
     ManagementSection.tsx
@@ -107,132 +217,167 @@ src/
     WhyChooseUsSection.tsx
     ZSConnectSection.tsx
   styles/
-    index.css                          # Tailwind v4 theme tokens & base accessibility styles
+    index.css                          # Tailwind CSS v4 @theme tokens & accessibility base styles
   App.tsx
   main.tsx
-index.html
-netlify.toml
-package.json
-tsconfig.json
-vercel.json
-vite.config.ts
+index.html                             # SEO metadata, favicons, & Google Fonts
+netlify.toml                           # Netlify build & header config
+package.json                           # Project dependencies & npm scripts
+tsconfig.json                          # Strict TypeScript config
+vercel.json                            # Vercel build & header config
+vite.config.ts                         # Vite plugins, LAN host config, & build output
 ```
 
 ---
 
-## Local Setup & Development
+## Screenshots Gallery
+
+All screenshots below were captured directly from the running production build (`npm run build` + `vite preview`) using headless Chromium at desktop (`1440×900`) and mobile (`390×844`) viewports.
+
+| Section | Preview |
+| :--- | :--- |
+| **Homepage** | ![Homepage](docs/screenshots/homepage.png) |
+| **About Us** | ![About Us](docs/screenshots/about.png) |
+| **Our Services** | ![Services](docs/screenshots/services.png) |
+| **What We Manage** | ![What We Manage](docs/screenshots/what-we-manage.png) |
+| **Our Products** | ![Our Products](docs/screenshots/products.png) |
+| **ZS Connect** | ![ZS Connect](docs/screenshots/zs-connect.png) |
+| **Interactive Map** | ![Map Integration](docs/screenshots/map-integration.png) |
+| **Contact & Enquiry Form** | ![Contact Section](docs/screenshots/contact.png) |
+| **Mobile Homepage (`390×844`)** | ![Mobile Homepage](docs/screenshots/mobile-homepage.png) |
+
+<details>
+<summary>View Desktop Full-Page Screenshot</summary>
+
+![Full-Page Desktop View](docs/screenshots/full-page.png)
+
+</details>
+
+---
+
+## Local Development Setup
 
 ### Prerequisites
 
-- **Node.js** `18+` (verified on Node `v20.20.0`)
-- **npm** `9+` (verified on npm `11.7.0`)
+- **Node.js** `18+` (verified on `v20.20.0`)
+- **npm** `9+` (verified on `11.7.0`)
 
-### Installation & Available Scripts
+### Clone, Install, and Start
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/manishvenki/zs-property-consultants-website.git
+
+cd zs-property-consultants-website
+
 npm install
 
-# 2. Start local development server (listens on 0.0.0.0:5173)
 npm run dev
-
-# 3. Run TypeScript type checks
-npm run typecheck
-
-# 4. Build production bundle (outputs static site to dist/)
-npm run build
-
-# 5. Preview the production build locally
-npm run preview
-
-# 6. Preview the production build on your local Wi-Fi / LAN (0.0.0.0:4173)
-npm run preview:network
 ```
+
+Available scripts from [package.json](package.json):
+
+| Command | Purpose |
+| :--- | :--- |
+| `npm run dev` | Start Vite development server (`0.0.0.0:5173`, `strictPort: true`) |
+| `npm run typecheck` | Run TypeScript static type checking (`tsc --noEmit`) |
+| `npm run build` | Type-check and compile the production static bundle into `dist/` |
+| `npm run preview` | Preview the production `dist/` build (`0.0.0.0:4173`) |
+| `npm run preview:network` | Explicitly serve the production preview on `0.0.0.0:4173` for LAN devices |
 
 ---
 
-## Run on the Local Network
+## Local Network Access
 
-You can run **ZS Property Consultants** on one host computer and test it live on phones, tablets, or other laptops connected to the same local Wi-Fi or LAN network.
-
-### 1. Install Dependencies
+[vite.config.ts](vite.config.ts) binds both the development server (`port: 5173`) and preview server (`port: 4173`) to `0.0.0.0` so phones, tablets, and laptops on the same Wi-Fi/LAN can access the live site.
 
 ```bash
-npm install
+npm run dev -- --host 0.0.0.0
 ```
 
-### 2. Start the Development Server (or LAN Preview)
-
-```bash
-npm run dev
-```
-
-Vite is configured in [vite.config.ts](vite.config.ts) to bind to `0.0.0.0` on port `5173` (`strictPort: true`). When the server starts, Vite detects your machine's local IPv4 address and displays both URLs in the terminal:
+When Vite starts, it detects your computer's local IPv4 address dynamically and prints both local and LAN URLs:
 
 ```text
   ➜  Local:   http://localhost:5173/
   ➜  Network: http://192.168.x.x:5173/
 ```
 
-To preview the production bundle over your local network instead of the dev server:
+- **Find Your IPv4 Manually:** Run `ipconfig` (Windows), `ipconfig getifaddr en0` (macOS), or `hostname -I` (Linux).
+- **Firewall & Wi-Fi Isolation:** Keep both devices on the same private Wi-Fi network (not a guest Wi-Fi with AP/Client Isolation enabled). If inbound connections are blocked on Windows, allow ports `5173` / `4173` for the **Private** firewall profile rather than disabling the firewall, and never expose the development server to the public internet.
+
+---
+
+## Environment Configuration
+
+This project uses **zero `.env` environment variables** and requires **no API keys or secrets**.
+
+All business identity, official contact channels, map links, services, and initiative metadata are configured in source-controlled TypeScript data files:
+
+- [src/data/siteConfig.ts](src/data/siteConfig.ts) — Official badge import, phone (`+91 76768 96491`), email (`zspropertyconsultants76@gmail.com`), WhatsApp (`917676896491`), office address, and Google Maps URLs.
+- [src/data/services.ts](src/data/services.ts) — Consultancy service items.
+- [src/data/products.ts](src/data/products.ts) — Digital initiatives catalog.
+- [src/data/zsConnect.ts](src/data/zsConnect.ts) — **ZS Connect** project details and status.
+
+---
+
+## Production Build
+
+Run TypeScript validation and build the optimized static bundle:
 
 ```bash
+npm run typecheck
 npm run build
-npm run preview:network
 ```
 
-This serves `dist/` on `0.0.0.0:4173` (`http://192.168.x.x:4173/`).
+The production build outputs static assets (HTML, hashed CSS/JS bundles, official badge asset, favicons, Open Graph image, and architectural photography) into `dist/`. Preview the production build locally before deploying:
 
-### 3. Find the Host Computer's IPv4 Address (If Needed)
-
-Because local DHCP IP addresses can change when switching networks, verify your current IPv4 address using:
-
-- **Windows (PowerShell / Command Prompt):**
-  ```powershell
-  ipconfig
-  ```
-  Check the **IPv4 Address** under your active **Wireless LAN adapter Wi-Fi** or **Ethernet** section (for example, `192.168.1.6`).
-- **macOS:**
-  ```bash
-  ipconfig getifaddr en0
-  ```
-- **Linux:**
-  ```bash
-  hostname -I
-  ```
-
-### 4. Access the Website From a Mobile Device
-
-1. Connect your mobile device to the **exact same Wi-Fi network / subnet** as the host computer.
-2. Open a browser on your mobile device and navigate to the `Network` URL displayed by Vite (e.g., `http://192.168.x.x:5173`).
-
-### 5. Network, Firewall, and Troubleshooting
-
-- **Same Local Network Required:** Keep the server on your private local network only. Do **not** expose the Vite development server to the public internet (for example, via router port forwarding).
-- **Allow Port Access in Your Firewall (Do Not Disable the Firewall):** If devices cannot reach the URL, add inbound allow rules for the Private network profile:
-  ```powershell
-  New-NetFirewallRule -DisplayName "Vite Local Dev (5173)" -Direction Inbound -Protocol TCP -LocalPort 5173 -Action Allow -Profile Private
-  New-NetFirewallRule -DisplayName "Vite Local Preview (4173)" -Direction Inbound -Protocol TCP -LocalPort 4173 -Action Allow -Profile Private
-  ```
-  Also ensure your Windows Wi-Fi connection profile is set to **Private** rather than **Public**.
-- **Guest Wi-Fi & AP/Client Isolation:** Guest networks, corporate Wi-Fi, and some mobile hotspots enable **Client / AP Isolation**, which blocks device-to-device traffic. Use a standard private Wi-Fi network for local device testing.
+```bash
+npm run preview
+```
 
 ---
 
-## Configuring Business Content & Assets
+## Deployment Guide
 
-- **Contact & Brand Settings ([src/data/siteConfig.ts](src/data/siteConfig.ts))**: Update `phoneDisplay`, `phoneHref` (`+917676896491`), `email` (`zspropertyconsultants76@gmail.com`), `whatsappNumber` (`917676896491`), Bengaluru office street address, consultation hours, or swap the imported `officialBadgeLogo` asset.
-- **Services ([src/data/services.ts](src/data/services.ts))**: Edit service descriptions, focus areas, and advisory scope notes.
-- **Products & Initiatives ([src/data/products.ts](src/data/products.ts))**: Extend `productsData` as new confirmed initiatives are introduced (supported statuses: `'In Development'`, `'Under Maintenance'`, `'Coming Soon'`, `'Available'`).
-- **ZS Connect ([src/data/zsConnect.ts](src/data/zsConnect.ts))**: Update confirmed project highlights, status, or set `externalProjectUrl` when a dedicated portal URL launches.
-- **SEO Files**: Update the canonical domain in [public/sitemap.xml](public/sitemap.xml) before production launch.
+Because `dist/` is a self-contained static site with no server runtime, deploy directly to any static hosting provider:
+
+- **Vercel:** Configured via [vercel.json](vercel.json) (`framework: "vite"`, `buildCommand: "npm run build"`, `outputDirectory: "dist"`, security headers included).
+- **Netlify:** Configured via [netlify.toml](netlify.toml) (`command = "npm run build"`, `publish = "dist"`, security headers included).
+- **Cloudflare Pages:** Set build command to `npm run build` and output directory to `dist` ([public/\_headers](public/_headers) supplies response security headers).
+
+Before launching on a custom production domain, update the canonical URL placeholder in [index.html](index.html) and [public/sitemap.xml](public/sitemap.xml).
 
 ---
 
-## Deployment
+## Security and Privacy Notes
 
-`npm run build` outputs a fully static site to `dist/` with no backend dependency:
+- **No Client-Side Storage of Customer Data:** The Business Enquiry Form never writes personal details to `localStorage`, `sessionStorage`, or cookies.
+- **No Automated Transmission:** Enquiries are never sent automatically in the background; visitors explicitly review and press **Send** inside WhatsApp or their default email client.
+- **Safe External Linking & Framing:** External links (`WhatsApp`, `Get Directions`, external project URLs) use `rel="noopener noreferrer"`; the Google Maps iframe uses `referrerPolicy="no-referrer-when-downgrade"`.
+- **Response Security Headers:** Configured across [vercel.json](vercel.json), [netlify.toml](netlify.toml), and [public/\_headers](public/_headers) (`X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`).
 
-- **Vercel**: Auto-configured via [vercel.json](vercel.json) (`npm run build` → `dist`).
-- **Netlify**: Auto-configured via [netlify.toml](netlify.toml) (`npm run build` → `dist`).
-- **Cloudflare Pages**: Build command `npm run build`, output directory `dist` (security headers provided in [public/_headers](public/_headers)).
+---
+
+## Future Development
+
+- Update `siteConfig.contact.details.businessHours` in [src/data/siteConfig.ts](src/data/siteConfig.ts) once final office consultation timings are confirmed.
+- Update the canonical domain in [index.html](index.html) and [public/sitemap.xml](public/sitemap.xml) when the custom domain goes live.
+- Publish confirmed **ZS Connect** milestones and set `externalProjectUrl` in [src/data/zsConnect.ts](src/data/zsConnect.ts) as the project progresses beyond development.
+
+---
+
+## Project Information
+
+| Detail | Value |
+| :--- | :--- |
+| **Company** | ZS Property Consultants |
+| **Location** | `#162, Seppings Road, Bharathinagar, Bengaluru, Karnataka – 560001, India` |
+| **Business Phone & WhatsApp** | `+91 76768 96491` |
+| **Official Email** | `zspropertyconsultants76@gmail.com` |
+| **Google Maps Directions** | [Open in Google Maps](https://maps.app.goo.gl/zP6ai9B2p2BdtfiFA) |
+| **Repository** | [manishvenki/zs-property-consultants-website](https://github.com/manishvenki/zs-property-consultants-website) |
+
+---
+
+## License and Copyright
+
+&copy; 2026 **ZS Property Consultants**. All rights reserved. Proprietary corporate website and brand assets (`ZS Property Consultants Badge.png`).
