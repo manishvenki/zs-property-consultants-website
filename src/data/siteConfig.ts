@@ -36,7 +36,6 @@ export interface SiteConfig {
     name: string;
     shortMark: string;
     tagline: string;
-    locationLabel: string;
     logo: LogoConfig;
   };
   hero: {
@@ -88,7 +87,6 @@ export const siteConfig: SiteConfig = {
     name: 'ZS Property Consultants',
     shortMark: 'ZS',
     tagline: 'Property Consultancy & Business Solutions',
-    locationLabel: 'Bengaluru, Karnataka, India',
     logo: {
       src: officialBadgeLogo,
       alt: 'ZS Property Consultants Logo',

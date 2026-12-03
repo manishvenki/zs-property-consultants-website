@@ -92,8 +92,8 @@ export function Hero() {
             </a>
           </div>
 
-          {/* Grounded Corporate Pillars (No invented stats) */}
-          <div className="mt-14 grid max-w-2xl grid-cols-1 gap-6 border-t border-[#D4AF37]/25 pt-7 sm:grid-cols-3">
+          {/* Grounded Practice Highlights (No invented stats or headquarters claim) */}
+          <div className="mt-14 grid max-w-xl grid-cols-1 gap-6 border-t border-[#D4AF37]/25 pt-7 sm:grid-cols-2 sm:gap-10">
             <div>
               <p className="text-[11px] uppercase tracking-[0.18em] text-[#D4AF37]">Practice Focus</p>
               <p className="mt-1 text-sm text-[#F5F0E6]/90">
@@ -105,10 +105,6 @@ export function Hero() {
               <p className="mt-1 text-sm text-[#F5F0E6]/90">
                 Transparent Coordination &amp; Documentation Support
               </p>
-            </div>
-            <div>
-              <p className="text-[11px] uppercase tracking-[0.18em] text-[#D4AF37]">Headquarters</p>
-              <p className="mt-1 text-sm text-[#F5F0E6]/90">{brand.locationLabel}</p>
             </div>
           </div>
         </motion.div>
